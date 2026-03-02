@@ -22,7 +22,7 @@
 
 
 
-<p align="left"> 🟢 Founder and CEO roshan infotech<br><br> 🟢 CyberSecurity Expert<br><br> 🟢  Am an experienced in kali linux and termux<br><br> 🟢 In my free time, I 
+<p align="left"> 🟢 Founder and CEO roshancodes <br><br> 🟢 CyberSecurity Expert<br><br> 🟢  Am an experienced in kali linux and termux<br><br> 🟢 In my free time, I 
     develop my knowledge in termux and kali linux.</p>
 
 
